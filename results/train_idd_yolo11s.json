@@ -1,0 +1,20 @@
+{
+  "tag": "idd_yolo11s",
+  "model": "yolo11s.pt",
+  "data": "./data/processed/idd_only/data.yaml",
+  "epochs": 60,
+  "imgsz": 640,
+  "batch": 16,
+  "freeze": 0,
+  "device": "0",
+  "duration_seconds": 867.9,
+  "duration_minutes": 14.5,
+  "best_weights": "./models/idd_yolo11s_best.pt",
+  "final_metrics": {
+    "metrics/precision(B)": 0.7987527538843331,
+    "metrics/recall(B)": 0.5724652466874689,
+    "metrics/mAP50(B)": 0.6292500035172426,
+    "metrics/mAP50-95(B)": 0.4170691521953983
+  },
+  "params": "yolo11s.pt"
+}
