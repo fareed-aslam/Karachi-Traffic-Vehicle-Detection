@@ -1,0 +1,91 @@
+# =============================================================================
+# Karachi Local Vehicle Detection - project configuration
+# =============================================================================
+# This file is the single source of truth for the class ontology and the
+# dataset split. Every script reads it. Change it here, not in the scripts.
+# =============================================================================
+
+project:
+  name: karachi-local-vehicles
+
+# -----------------------------------------------------------------------------
+# Canonical classes. Order defines the integer id used in every YOLO label file.
+# Keep the order stable once annotations exist; changing it invalidates labels.
+# Ids 1-3 are reserved slots kept for label-index compatibility; the deployed
+# system only detects the classes listed under `active_classes`.
+# -----------------------------------------------------------------------------
+classes:
+  - rickshaw # 0  three-wheeler passenger auto-rickshaw (yellow/black in KHI)
+  - reserved_1 # 1  reserved label slot (no annotated instances)
+  - reserved_2 # 2  reserved label slot (no annotated instances)
+  - reserved_3 # 3  reserved label slot (no annotated instances)
+  - bus # 4  bus, coach, minibus
+  - motorcycle # 5  motorcycle / scooter with or without rider
+
+# Classes that are actually annotated, trained on and reported.
+active_classes:
+  - rickshaw
+  - bus
+  - motorcycle
+
+# Human-readable labels used in reports and the demo UI.
+display_names:
+  rickshaw: "Rickshaw"
+  bus: "Bus / Coach"
+  motorcycle: "Motorcycle"
+
+# -----------------------------------------------------------------------------
+# Dataset split. Splits are made over *groups* (source clip / burst), not over
+# individual frames, so near-duplicate frames cannot leak across train and test.
+# -----------------------------------------------------------------------------
+split:
+  train: 0.70
+  val: 0.20
+  test: 0.10
+  seed: 42
+  group_by_source_clip: true
+  dedupe_hamming: 6 # dHash Hamming distance treated as a duplicate
+  max_empty_fraction: 0.15 # warn above this share of background-only images
+
+# -----------------------------------------------------------------------------
+# Training defaults. Overridable on the command line / in the notebook.
+# -----------------------------------------------------------------------------
+train:
+  model: yolo11n.pt
+  imgsz: 640
+  epochs: 80
+  patience: 20
+  batch: 16 # Colab T4 handles 16 at 640 for yolo11n
+  optimizer: auto
+  lr0: 0.01
+  lrf: 0.01
+  warmup_epochs: 3.0
+  weight_decay: 0.0005
+  cos_lr: true
+  cache: disk
+  workers: 4
+  seed: 42
+  plots: true
+
+# -----------------------------------------------------------------------------
+# Evaluation defaults.
+# -----------------------------------------------------------------------------
+eval:
+  conf: 0.25 # operating point for P / R / F1 / galleries
+  iou: 0.50
+  ap_iou_min: 0.50
+  ap_iou_max: 0.95
+  ap_iou_steps: 10
+  max_det: 300
+  bootstrap: 300 # image-level bootstrap resamples for 95% CI of mAP@0.5
+
+# -----------------------------------------------------------------------------
+# Demo defaults.
+# -----------------------------------------------------------------------------
+demo:
+  weights: models/best.pt
+  imgsz: 640
+  conf: 0.25
+  iou: 0.45
+  blur_faces: true
+  blur_plates: false
