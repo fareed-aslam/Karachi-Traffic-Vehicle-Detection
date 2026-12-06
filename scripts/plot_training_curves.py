@@ -6,7 +6,7 @@ into report-ready figures, and can compare several runs on one axis.
 
 Usage
 -----
-    python scripts/plot_training_curves.py --csv path/to/csv_*\**\results.csv
+    python scripts/plot_training_curves.py --csv "path/to/csv_*/**/results.csv"
     python scripts/plot_training_curves.py --csv runs/finetune/*/results.csv --out reports/figures
 """
 
