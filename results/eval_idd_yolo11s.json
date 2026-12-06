@@ -1,0 +1,209 @@
+{
+  "n_images": 139,
+  "n_gt": 659,
+  "n_classes": 6,
+  "class_names": [
+    "rickshaw",
+    "bus",
+    "motorcycle"
+  ],
+  "conf": 0.25,
+  "iou": 0.5,
+  "iou_thresholds": [
+    0.5,
+    0.55,
+    0.6,
+    0.65,
+    0.7,
+    0.75,
+    0.8,
+    0.85,
+    0.9,
+    0.95
+  ],
+  "map50": 0.6190363333333334,
+  "map50_95": 0.4045019000000001,
+  "precision": 0.7158671586715867,
+  "recall": 0.5887708649468892,
+  "f1": 0.6461282264779351,
+  "tp": 388,
+  "fp": 154,
+  "fn": 271,
+  "per_class": {
+    "rickshaw": {
+      "ap50": 0.609609,
+      "ap75": 0.474274,
+      "ap50_95": 0.43617620000000007,
+      "precision": 0.8064516129032258,
+      "recall": 0.528169014084507,
+      "f1": 0.6382978723404256,
+      "n_gt": 142,
+      "n_pred": 93,
+      "tp": 75,
+      "fp": 18,
+      "fn": 67
+    },
+    "bus": {
+      "ap50": 0.617221,
+      "ap75": 0.442786,
+      "ap50_95": 0.434476,
+      "precision": 0.8,
+      "recall": 0.5842696629213483,
+      "f1": 0.6753246753246754,
+      "n_gt": 89,
+      "n_pred": 65,
+      "tp": 52,
+      "fp": 13,
+      "fn": 37
+    },
+    "motorcycle": {
+      "ap50": 0.630279,
+      "ap75": 0.347268,
+      "ap50_95": 0.34285350000000003,
+      "precision": 0.6796875,
+      "recall": 0.6098130841121495,
+      "f1": 0.6428571428571428,
+      "n_gt": 428,
+      "n_pred": 384,
+      "tp": 261,
+      "fp": 123,
+      "fn": 167
+    }
+  },
+  "coverage": {
+    "covered": 389,
+    "n_gt": 659,
+    "recall": 0.590288315629742,
+    "per_class": {
+      "rickshaw": {
+        "covered": 75,
+        "n_gt": 142,
+        "recall": 0.528169014084507
+      },
+      "bus": {
+        "covered": 53,
+        "n_gt": 89,
+        "recall": 0.5955056179775281
+      },
+      "motorcycle": {
+        "covered": 261,
+        "n_gt": 428,
+        "recall": 0.6098130841121495
+      }
+    }
+  },
+  "map50_ci95": {
+    "low": 0.564713734920335,
+    "high": 0.6753935223447759,
+    "mean": 0.6229724013497828,
+    "n": 300
+  },
+  "confusion_matrix": [
+    [
+      75,
+      0,
+      0,
+      67
+    ],
+    [
+      1,
+      52,
+      0,
+      36
+    ],
+    [
+      0,
+      0,
+      261,
+      167
+    ],
+    [
+      17,
+      13,
+      123,
+      0
+    ]
+  ],
+  "confusion_labels": [
+    "rickshaw",
+    "bus",
+    "motorcycle",
+    "background"
+  ],
+  "error_buckets": {
+    "all": {
+      "tp": 388,
+      "fp": 154,
+      "fn": 271,
+      "n_images": 139,
+      "n_gt": 659,
+      "precision": 0.7158671586715867,
+      "recall": 0.5887708649468892,
+      "f1": 0.6461282264779351
+    },
+    "crowded": {
+      "tp": 196,
+      "fp": 103,
+      "fn": 183,
+      "n_images": 28,
+      "n_gt": 379,
+      "precision": 0.6555183946488294,
+      "recall": 0.5171503957783641,
+      "f1": 0.5781710914454277
+    },
+    "occluded": {
+      "tp": 246,
+      "fp": 112,
+      "fn": 197,
+      "n_images": 47,
+      "n_gt": 443,
+      "precision": 0.6871508379888268,
+      "recall": 0.5553047404063205,
+      "f1": 0.6142322097378277
+    },
+    "small_objects": {
+      "tp": 226,
+      "fp": 109,
+      "fn": 218,
+      "n_images": 58,
+      "n_gt": 444,
+      "precision": 0.6746268656716418,
+      "recall": 0.509009009009009,
+      "f1": 0.5802310654685494
+    },
+    "night": {
+      "tp": 11,
+      "fp": 5,
+      "fn": 6,
+      "n_images": 2,
+      "n_gt": 17,
+      "precision": 0.6875,
+      "recall": 0.6470588235294118,
+      "f1": 0.6666666666666667
+    }
+  },
+  "tag": "idd_yolo11s",
+  "weights": "models/idd_yolo11s_best.pt",
+  "baseline_coco": false,
+  "split": "test",
+  "data_yaml": "./data/processed/idd_only/data.yaml",
+  "model_names": {
+    "0": "rickshaw",
+    "1": "reserved_1",
+    "2": "reserved_2",
+    "3": "reserved_3",
+    "4": "bus",
+    "5": "motorcycle"
+  },
+  "prediction_stats": {
+    "mapped:finetuned": 9917
+  },
+  "extra_pred_classes": [],
+  "predict_conf": 0.001,
+  "confusion_row_labels": [
+    "rickshaw",
+    "bus",
+    "motorcycle",
+    "background"
+  ]
+}
