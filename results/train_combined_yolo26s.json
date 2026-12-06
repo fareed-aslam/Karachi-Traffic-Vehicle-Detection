@@ -1,0 +1,20 @@
+{
+  "tag": "combined_yolo26s",
+  "model": "yolo26s.pt",
+  "data": "./data/processed/combined/data.yaml",
+  "epochs": 60,
+  "imgsz": 640,
+  "batch": 16,
+  "freeze": 0,
+  "device": "0",
+  "duration_seconds": 3217.5,
+  "duration_minutes": 53.6,
+  "best_weights": "./models/combined_yolo26s_best.pt",
+  "final_metrics": {
+    "metrics/precision(B)": 0.7588441152364944,
+    "metrics/recall(B)": 0.5558505373477777,
+    "metrics/mAP50(B)": 0.6177964071972099,
+    "metrics/mAP50-95(B)": 0.381345177684338
+  },
+  "params": "yolo26s.pt"
+}
