@@ -1,0 +1,210 @@
+{
+  "n_images": 139,
+  "n_gt": 659,
+  "n_classes": 6,
+  "class_names": [
+    "rickshaw",
+    "bus",
+    "motorcycle"
+  ],
+  "conf": 0.25,
+  "iou": 0.5,
+  "iou_thresholds": [
+    0.5,
+    0.55,
+    0.6,
+    0.65,
+    0.7,
+    0.75,
+    0.8,
+    0.85,
+    0.9,
+    0.95
+  ],
+  "map50": 0.709188,
+  "map50_95": 0.4926941333333333,
+  "precision": 0.5490430622009569,
+  "recall": 0.6965098634294385,
+  "f1": 0.6140468227424749,
+  "tp": 459,
+  "fp": 377,
+  "fn": 200,
+  "per_class": {
+    "rickshaw": {
+      "ap50": 0.710565,
+      "ap75": 0.537759,
+      "ap50_95": 0.5120368999999999,
+      "precision": 0.5647058823529412,
+      "recall": 0.676056338028169,
+      "f1": 0.6153846153846153,
+      "n_gt": 142,
+      "n_pred": 170,
+      "tp": 96,
+      "fp": 74,
+      "fn": 46
+    },
+    "bus": {
+      "ap50": 0.732968,
+      "ap75": 0.656994,
+      "ap50_95": 0.5707267,
+      "precision": 0.62,
+      "recall": 0.6966292134831461,
+      "f1": 0.656084656084656,
+      "n_gt": 89,
+      "n_pred": 100,
+      "tp": 62,
+      "fp": 38,
+      "fn": 27
+    },
+    "motorcycle": {
+      "ap50": 0.684031,
+      "ap75": 0.402247,
+      "ap50_95": 0.39531879999999997,
+      "precision": 0.5318021201413428,
+      "recall": 0.7032710280373832,
+      "f1": 0.6056338028169014,
+      "n_gt": 428,
+      "n_pred": 566,
+      "tp": 301,
+      "fp": 265,
+      "fn": 127
+    }
+  },
+  "coverage": {
+    "covered": 462,
+    "n_gt": 659,
+    "recall": 0.701062215477997,
+    "per_class": {
+      "rickshaw": {
+        "covered": 96,
+        "n_gt": 142,
+        "recall": 0.676056338028169
+      },
+      "bus": {
+        "covered": 65,
+        "n_gt": 89,
+        "recall": 0.7303370786516854
+      },
+      "motorcycle": {
+        "covered": 301,
+        "n_gt": 428,
+        "recall": 0.7032710280373832
+      }
+    }
+  },
+  "map50_ci95": {
+    "low": 0.6683715432032007,
+    "high": 0.7563185556702472,
+    "mean": 0.7110733292733171,
+    "n": 300
+  },
+  "confusion_matrix": [
+    [
+      96,
+      0,
+      0,
+      46
+    ],
+    [
+      3,
+      62,
+      0,
+      24
+    ],
+    [
+      0,
+      0,
+      301,
+      127
+    ],
+    [
+      71,
+      38,
+      265,
+      0
+    ]
+  ],
+  "confusion_labels": [
+    "rickshaw",
+    "bus",
+    "motorcycle",
+    "background"
+  ],
+  "error_buckets": {
+    "all": {
+      "tp": 459,
+      "fp": 377,
+      "fn": 200,
+      "n_images": 139,
+      "n_gt": 659,
+      "precision": 0.5490430622009569,
+      "recall": 0.6965098634294385,
+      "f1": 0.6140468227424749
+    },
+    "crowded": {
+      "tp": 234,
+      "fp": 249,
+      "fn": 145,
+      "n_images": 28,
+      "n_gt": 379,
+      "precision": 0.484472049689441,
+      "recall": 0.6174142480211082,
+      "f1": 0.54292343387471
+    },
+    "occluded": {
+      "tp": 291,
+      "fp": 271,
+      "fn": 152,
+      "n_images": 47,
+      "n_gt": 443,
+      "precision": 0.5177935943060499,
+      "recall": 0.6568848758465011,
+      "f1": 0.5791044776119404
+    },
+    "small_objects": {
+      "tp": 274,
+      "fp": 279,
+      "fn": 170,
+      "n_images": 58,
+      "n_gt": 444,
+      "precision": 0.49547920433996384,
+      "recall": 0.6171171171171171,
+      "f1": 0.5496489468405216
+    },
+    "night": {
+      "tp": 11,
+      "fp": 16,
+      "fn": 6,
+      "n_images": 2,
+      "n_gt": 17,
+      "precision": 0.4074074074074074,
+      "recall": 0.6470588235294118,
+      "f1": 0.5
+    }
+  },
+  "tag": "xl_yolo11s_1024",
+  "weights": "models/xl_yolo11s_1024_best.pt",
+  "baseline_coco": false,
+  "split": "test",
+  "data_yaml": "./data/processed/combined_xl/data.yaml",
+  "model_names": {
+    "0": "rickshaw",
+    "1": "reserved_1",
+    "2": "reserved_2",
+    "3": "reserved_3",
+    "4": "bus",
+    "5": "motorcycle"
+  },
+  "prediction_stats": {
+    "mapped:finetuned": 16442
+  },
+  "extra_pred_classes": [],
+  "predict_conf": 0.001,
+  "tta": true,
+  "confusion_row_labels": [
+    "rickshaw",
+    "bus",
+    "motorcycle",
+    "background"
+  ]
+}
