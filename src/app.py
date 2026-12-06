@@ -192,10 +192,8 @@ if __name__ == "__main__":
             + (f"A smoke-test model exists at {alt}." if alt.exists() else "")
         )
 
-    examples: list[str] = []
-    ex_dir = PROJECT_ROOT / "data" / "processed" / load_config()["project"]["name"] / "images" / "test"
-    if ex_dir.exists():
-        examples = [str(p) for p in sorted(ex_dir.glob("*.jpg"))[:6]]
+    sample = PROJECT_ROOT / "docs" / "media" / "synthetic-traffic.jpg"
+    examples = [str(sample)] if sample.is_file() else []
 
     demo = build(weights, a.imgsz, a.conf, a.iou, a.device,
                  not a.no_face_blur, a.plate_weights, examples)
