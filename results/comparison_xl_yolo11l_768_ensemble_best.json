@@ -1,0 +1,182 @@
+{
+  "baseline_tag": "xl_yolo11l_768",
+  "finetuned_tag": "ensemble_best",
+  "n_images": 139,
+  "overall": {
+    "map50": {
+      "label": "mAP@0.5",
+      "baseline": 0.7424013333333334,
+      "finetuned": 0.7517696666666667,
+      "delta": 0.009368333333333312,
+      "relative": 0.012618960813647934
+    },
+    "map50_95": {
+      "label": "mAP@0.5:0.95",
+      "baseline": 0.5107928,
+      "finetuned": 0.5161200666666667,
+      "delta": 0.005327266666666608,
+      "relative": 0.010429408297584868
+    },
+    "precision": {
+      "label": "Precision",
+      "baseline": 0.6271870794078062,
+      "finetuned": 0.5294736842105263,
+      "delta": -0.09771339519727984,
+      "relative": -0.15579625028235822
+    },
+    "recall": {
+      "label": "Recall",
+      "baseline": 0.7071320182094082,
+      "finetuned": 0.7632776934749621,
+      "delta": 0.05614567526555392,
+      "relative": 0.07939914163090135
+    },
+    "f1": {
+      "label": "F1",
+      "baseline": 0.6647646219686162,
+      "finetuned": 0.6252330640149162,
+      "delta": -0.0395315579537,
+      "relative": -0.05946700026940709
+    }
+  },
+  "per_class": {
+    "rickshaw": {
+      "n_gt": 142,
+      "ap50": {
+        "baseline": 0.705511,
+        "finetuned": 0.754541,
+        "delta": 0.04903000000000002
+      },
+      "ap50_95": {
+        "baseline": 0.5212986000000001,
+        "finetuned": 0.5473800000000001,
+        "delta": 0.026081400000000032
+      },
+      "precision": {
+        "baseline": 0.6597222222222222,
+        "finetuned": 0.5045871559633027,
+        "delta": -0.15513506625891949
+      },
+      "recall": {
+        "baseline": 0.6690140845070423,
+        "finetuned": 0.7746478873239436,
+        "delta": 0.10563380281690138
+      },
+      "f1": {
+        "baseline": 0.6643356643356644,
+        "finetuned": 0.611111111111111,
+        "delta": -0.05322455322455333
+      }
+    },
+    "bus": {
+      "n_gt": 89,
+      "ap50": {
+        "baseline": 0.815896,
+        "finetuned": 0.778647,
+        "delta": -0.03724899999999998
+      },
+      "ap50_95": {
+        "baseline": 0.5890648999999999,
+        "finetuned": 0.5995537999999999,
+        "delta": 0.010488900000000023
+      },
+      "precision": {
+        "baseline": 0.75,
+        "finetuned": 0.5538461538461539,
+        "delta": -0.19615384615384612
+      },
+      "recall": {
+        "baseline": 0.8089887640449438,
+        "finetuned": 0.8089887640449438,
+        "delta": 0.0
+      },
+      "f1": {
+        "baseline": 0.7783783783783783,
+        "finetuned": 0.6575342465753424,
+        "delta": -0.12084413180303588
+      }
+    },
+    "motorcycle": {
+      "n_gt": 428,
+      "ap50": {
+        "baseline": 0.705797,
+        "finetuned": 0.722121,
+        "delta": 0.016324000000000005
+      },
+      "ap50_95": {
+        "baseline": 0.4220149,
+        "finetuned": 0.40142639999999996,
+        "delta": -0.020588500000000065
+      },
+      "precision": {
+        "baseline": 0.5944333996023857,
+        "finetuned": 0.5332225913621262,
+        "delta": -0.061210808240259484
+      },
+      "recall": {
+        "baseline": 0.6985981308411215,
+        "finetuned": 0.75,
+        "delta": 0.051401869158878455
+      },
+      "f1": {
+        "baseline": 0.6423200859291085,
+        "finetuned": 0.6233009708737864,
+        "delta": -0.019019115055322056
+      }
+    }
+  },
+  "coverage": {
+    "baseline": {
+      "covered": 467,
+      "n_gt": 659,
+      "recall": 0.708649468892261,
+      "per_class": {
+        "rickshaw": {
+          "covered": 95,
+          "n_gt": 142,
+          "recall": 0.6690140845070423
+        },
+        "bus": {
+          "covered": 73,
+          "n_gt": 89,
+          "recall": 0.8202247191011236
+        },
+        "motorcycle": {
+          "covered": 299,
+          "n_gt": 428,
+          "recall": 0.6985981308411215
+        }
+      }
+    },
+    "finetuned": {
+      "covered": 506,
+      "n_gt": 659,
+      "recall": 0.7678300455235205,
+      "per_class": {
+        "rickshaw": {
+          "covered": 110,
+          "n_gt": 142,
+          "recall": 0.7746478873239436
+        },
+        "bus": {
+          "covered": 75,
+          "n_gt": 89,
+          "recall": 0.8426966292134831
+        },
+        "motorcycle": {
+          "covered": 321,
+          "n_gt": 428,
+          "recall": 0.75
+        }
+      }
+    }
+  },
+  "paired_bootstrap": {
+    "delta_mean": 0.022845288276011337,
+    "ci_low": -0.00012678513199034492,
+    "ci_high": 0.04297316502324008,
+    "p_not_better": 0.029900332225913623,
+    "n_resamples": 300,
+    "n_images": 139
+  }
+}
