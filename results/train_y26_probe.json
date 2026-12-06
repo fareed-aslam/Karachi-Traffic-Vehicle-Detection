@@ -1,0 +1,20 @@
+{
+  "tag": "y26_probe",
+  "model": "yolo26s.pt",
+  "data": "./data/processed/combined/data.yaml",
+  "epochs": 1,
+  "imgsz": 640,
+  "batch": 4,
+  "freeze": 0,
+  "device": "0",
+  "duration_seconds": 283.0,
+  "duration_minutes": 4.7,
+  "best_weights": "./models/y26_probe_best.pt",
+  "final_metrics": {
+    "metrics/precision(B)": 0.41464212953044616,
+    "metrics/recall(B)": 0.3073754169316853,
+    "metrics/mAP50(B)": 0.3133987215228918,
+    "metrics/mAP50-95(B)": 0.1844410840505751
+  },
+  "params": "yolo26s.pt"
+}
