@@ -49,7 +49,7 @@ def main() -> int:
     else:
         items.sort(key=lambda kv: kv[1].get(args.sort) or 0, reverse=True)
 
-    print(f"\n{'tag':<26}{'imgs':>6}{'mAP50':>8}{'mAP50-95':>10}{'P':>8}{'R':>8}{'F1':>8}  {'tta':<5}{'CI(mAP50)':<18}data")
+    print(f"\n{'tag':<26}{'imgs':>6}{'mAP50':>8}{'mAP50-95':>10}{'P':>8}{'R':>8}{'F1':>8}  {'tta':<7}{'CI(mAP50)':<18}data")
     print("-" * 118)
     for tag, d in items:
         ci = d.get("map50_ci95") or {}
@@ -57,7 +57,7 @@ def main() -> int:
         data = str(d.get("data_yaml", "")).replace("\\", "/").split("/data/processed/")[-1].split("/")[0]
         print(f"{tag:<26}{d.get('n_images', 0):>6}{d.get('map50', 0):>8.3f}{d.get('map50_95', 0):>10.3f}"
               f"{d.get('precision', 0):>8.3f}{d.get('recall', 0):>8.3f}{d.get('f1', 0):>8.3f}  "
-              f"{str(d.get('tta', False)):<5}{ci_s:<18}{data}")
+              f"{str(d.get('tta', False)):<7}{ci_s:<18}{data}")
 
     if args.per_class:
         print("\nPer-class AP@0.5")
