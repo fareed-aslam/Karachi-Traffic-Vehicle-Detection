@@ -1,0 +1,24 @@
+{
+  "tag": "xl_yolo11l_768",
+  "model": "yolo11l.pt",
+  "data": "./data/processed/combined_xl/data.yaml",
+  "epochs": 70,
+  "imgsz": 768,
+  "batch": 4,
+  "freeze": 0,
+  "device": "0",
+  "duration_seconds": 20573.5,
+  "duration_minutes": 342.9,
+  "best_weights": "./models/xl_yolo11l_768_best.pt",
+  "final_metrics": {
+    "metrics/precision(B)": 0.8362330952984504,
+    "metrics/recall(B)": 0.6434681354047047,
+    "metrics/mAP50(B)": 0.714499729593662,
+    "metrics/mAP50-95(B)": 0.4775505088537783
+  },
+  "epochs_csv": "./results/train_xl_yolo11l_768_epochs.csv",
+  "epochs_run": 70,
+  "best_epoch": 60,
+  "best_map50": 0.71496,
+  "params": "yolo11l.pt"
+}
