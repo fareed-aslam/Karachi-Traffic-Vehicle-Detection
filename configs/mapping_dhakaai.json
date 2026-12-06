@@ -1,0 +1,21 @@
+{
+  "three wheelers (CNG)": "rickshaw",
+  "bus": "bus",
+  "minibus": "bus",
+  "motorbike": "motorcycle",
+  "scooter": "motorcycle",
+  "rickshaw": null,
+  "auto rickshaw": null,
+  "bicycle": null,
+  "car": null,
+  "suv": null,
+  "van": null,
+  "minivan": null,
+  "human hauler": null,
+  "taxi": null,
+  "ambulance": null,
+  "army vehicle": null,
+  "policecar": null,
+  "garbagevan": null,
+  "wheelbarrow": null
+}
