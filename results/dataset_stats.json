@@ -1,0 +1,157 @@
+{
+  "classes": [
+    "rickshaw",
+    "bus",
+    "motorcycle"
+  ],
+  "splits": {
+    "train": {
+      "images": 4909,
+      "boxes": 19644,
+      "empty_images": 0,
+      "boxes_per_image": 4.002,
+      "per_class": {
+        "rickshaw": 5147,
+        "bus": 4596,
+        "motorcycle": 9901
+      },
+      "brightness_mean": 104.68
+    },
+    "val": {
+      "images": 1400,
+      "boxes": 6860,
+      "empty_images": 0,
+      "boxes_per_image": 4.9,
+      "per_class": {
+        "rickshaw": 1506,
+        "bus": 1124,
+        "motorcycle": 4230
+      },
+      "brightness_mean": 97.9
+    },
+    "test": {
+      "images": 139,
+      "boxes": 659,
+      "empty_images": 0,
+      "boxes_per_image": 4.741,
+      "per_class": {
+        "rickshaw": 142,
+        "bus": 89,
+        "motorcycle": 428
+      },
+      "brightness_mean": 97.13
+    }
+  },
+  "sources": [
+    {
+      "name": "dhakaai",
+      "images": 2488,
+      "boxes": 8739,
+      "dropped_boxes": 13715,
+      "missing_labels": 0,
+      "unreadable": 0,
+      "per_class": {
+        "bus": 3428,
+        "motorcycle": 2322,
+        "rickshaw": 2989
+      },
+      "mapping": {
+        "ambulance": null,
+        "army vehicle": null,
+        "auto rickshaw": null,
+        "bicycle": null,
+        "bus": "bus",
+        "car": null,
+        "garbagevan": null,
+        "human hauler": null,
+        "minibus": "bus",
+        "minivan": null,
+        "motorbike": "motorcycle",
+        "policecar": null,
+        "rickshaw": null,
+        "scooter": "motorcycle",
+        "suv": null,
+        "taxi": null,
+        "three wheelers (CNG)": "rickshaw",
+        "van": null,
+        "wheelbarrow": null
+      }
+    },
+    {
+      "name": "idd",
+      "images": 1386,
+      "boxes": 6518,
+      "dropped_boxes": 0,
+      "missing_labels": 0,
+      "unreadable": 0,
+      "per_class": {
+        "motorcycle": 4276,
+        "rickshaw": 1408,
+        "bus": 834
+      },
+      "mapping": {
+        "traffic sign": null,
+        "motorcycle": "motorcycle",
+        "car": null,
+        "rider": null,
+        "person": null,
+        "autorickshaw": "rickshaw",
+        "vehicle fallback": null,
+        "bus": "bus"
+      }
+    },
+    {
+      "name": "idd_more",
+      "images": 1977,
+      "boxes": 9258,
+      "dropped_boxes": 0,
+      "missing_labels": 0,
+      "unreadable": 0,
+      "per_class": {
+        "motorcycle": 6188,
+        "rickshaw": 1932,
+        "bus": 1138
+      },
+      "mapping": {
+        "traffic sign": null,
+        "motorcycle": "motorcycle",
+        "car": null,
+        "rider": null,
+        "person": null,
+        "autorickshaw": "rickshaw",
+        "vehicle fallback": null,
+        "bus": "bus"
+      }
+    },
+    {
+      "name": "idd_val",
+      "images": 2000,
+      "boxes": 9207,
+      "dropped_boxes": 0,
+      "missing_labels": 0,
+      "unreadable": 0,
+      "per_class": {
+        "motorcycle": 6081,
+        "rickshaw": 1878,
+        "bus": 1248
+      },
+      "mapping": {
+        "traffic sign": null,
+        "motorcycle": "motorcycle",
+        "car": null,
+        "rider": null,
+        "person": null,
+        "autorickshaw": "rickshaw",
+        "vehicle fallback": null,
+        "bus": "bus"
+      }
+    }
+  ],
+  "duplicates_removed": 1386,
+  "background_capped": 0,
+  "leakage_removed": 17,
+  "split_policy": "grouped 70%/20%/10%, dedupe hamming<=6, seed=42, pinned test groups from data/processed/idd_only/split_manifest.csv",
+  "data_yaml": "./data/processed/combined_xl/data.yaml",
+  "total_images": 6448,
+  "total_boxes": 27163
+}
