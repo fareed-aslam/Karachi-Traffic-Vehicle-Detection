@@ -1,0 +1,182 @@
+{
+  "baseline_tag": "baseline_xl",
+  "finetuned_tag": "xl_yolo11s_1024",
+  "n_images": 139,
+  "overall": {
+    "map50": {
+      "label": "mAP@0.5",
+      "baseline": 0.25931466666666664,
+      "finetuned": 0.709188,
+      "delta": 0.4498733333333334,
+      "relative": 1.734854950999044
+    },
+    "map50_95": {
+      "label": "mAP@0.5:0.95",
+      "baseline": 0.16609393333333333,
+      "finetuned": 0.4926941333333333,
+      "delta": 0.32660019999999995,
+      "relative": 1.9663583939850902
+    },
+    "precision": {
+      "label": "Precision",
+      "baseline": 0.27929373996789725,
+      "finetuned": 0.5490430622009569,
+      "delta": 0.26974932223305964,
+      "relative": 0.9658265962712423
+    },
+    "recall": {
+      "label": "Recall",
+      "baseline": 0.26403641881638845,
+      "finetuned": 0.6965098634294385,
+      "delta": 0.4324734446130501,
+      "relative": 1.637931034482759
+    },
+    "f1": {
+      "label": "F1",
+      "baseline": 0.2714508580343214,
+      "finetuned": 0.6140468227424749,
+      "delta": 0.3425959647081535,
+      "relative": 1.262092030907623
+    }
+  },
+  "per_class": {
+    "rickshaw": {
+      "n_gt": 142,
+      "ap50": {
+        "baseline": 0.0,
+        "finetuned": 0.710565,
+        "delta": 0.710565
+      },
+      "ap50_95": {
+        "baseline": 0.0,
+        "finetuned": 0.5120368999999999,
+        "delta": 0.5120368999999999
+      },
+      "precision": {
+        "baseline": 0.0,
+        "finetuned": 0.5647058823529412,
+        "delta": 0.5647058823529412
+      },
+      "recall": {
+        "baseline": 0.0,
+        "finetuned": 0.676056338028169,
+        "delta": 0.676056338028169
+      },
+      "f1": {
+        "baseline": 0.0,
+        "finetuned": 0.6153846153846153,
+        "delta": 0.6153846153846153
+      }
+    },
+    "bus": {
+      "n_gt": 89,
+      "ap50": {
+        "baseline": 0.384901,
+        "finetuned": 0.732968,
+        "delta": 0.34806699999999996
+      },
+      "ap50_95": {
+        "baseline": 0.2969997,
+        "finetuned": 0.5707267,
+        "delta": 0.27372700000000005
+      },
+      "precision": {
+        "baseline": 0.7111111111111111,
+        "finetuned": 0.62,
+        "delta": -0.09111111111111114
+      },
+      "recall": {
+        "baseline": 0.3595505617977528,
+        "finetuned": 0.6966292134831461,
+        "delta": 0.3370786516853933
+      },
+      "f1": {
+        "baseline": 0.4776119402985074,
+        "finetuned": 0.656084656084656,
+        "delta": 0.17847271578614865
+      }
+    },
+    "motorcycle": {
+      "n_gt": 428,
+      "ap50": {
+        "baseline": 0.393043,
+        "finetuned": 0.684031,
+        "delta": 0.29098799999999997
+      },
+      "ap50_95": {
+        "baseline": 0.20128210000000002,
+        "finetuned": 0.39531879999999997,
+        "delta": 0.19403669999999995
+      },
+      "precision": {
+        "baseline": 0.7593582887700535,
+        "finetuned": 0.5318021201413428,
+        "delta": -0.22755616862871075
+      },
+      "recall": {
+        "baseline": 0.3317757009345794,
+        "finetuned": 0.7032710280373832,
+        "delta": 0.37149532710280375
+      },
+      "f1": {
+        "baseline": 0.46178861788617875,
+        "finetuned": 0.6056338028169014,
+        "delta": 0.14384518493072262
+      }
+    }
+  },
+  "coverage": {
+    "baseline": {
+      "covered": 242,
+      "n_gt": 659,
+      "recall": 0.36722306525037934,
+      "per_class": {
+        "rickshaw": {
+          "covered": 50,
+          "n_gt": 142,
+          "recall": 0.352112676056338
+        },
+        "bus": {
+          "covered": 47,
+          "n_gt": 89,
+          "recall": 0.5280898876404494
+        },
+        "motorcycle": {
+          "covered": 145,
+          "n_gt": 428,
+          "recall": 0.338785046728972
+        }
+      }
+    },
+    "finetuned": {
+      "covered": 462,
+      "n_gt": 659,
+      "recall": 0.701062215477997,
+      "per_class": {
+        "rickshaw": {
+          "covered": 96,
+          "n_gt": 142,
+          "recall": 0.676056338028169
+        },
+        "bus": {
+          "covered": 65,
+          "n_gt": 89,
+          "recall": 0.7303370786516854
+        },
+        "motorcycle": {
+          "covered": 301,
+          "n_gt": 428,
+          "recall": 0.7032710280373832
+        }
+      }
+    }
+  },
+  "paired_bootstrap": {
+    "delta_mean": 0.4491115561953447,
+    "ci_low": 0.40214993672868493,
+    "ci_high": 0.5019411438029444,
+    "p_not_better": 0.0033222591362126247,
+    "n_resamples": 300,
+    "n_images": 139
+  }
+}
