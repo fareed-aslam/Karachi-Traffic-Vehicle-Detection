@@ -1,0 +1,20 @@
+{
+  "tag": "xl_yolo11m_896",
+  "model": "yolo11m.pt",
+  "data": "./data/processed/combined_xl/data.yaml",
+  "epochs": 100,
+  "imgsz": 896,
+  "batch": 4,
+  "freeze": 0,
+  "device": "0",
+  "duration_seconds": 25289.6,
+  "duration_minutes": 421.5,
+  "best_weights": "./models/xl_yolo11m_896_best.pt",
+  "final_metrics": {
+    "metrics/precision(B)": 0.8310699729150656,
+    "metrics/recall(B)": 0.6158348579938676,
+    "metrics/mAP50(B)": 0.6968383226079129,
+    "metrics/mAP50-95(B)": 0.45249062912269644
+  },
+  "params": "yolo11m.pt"
+}
