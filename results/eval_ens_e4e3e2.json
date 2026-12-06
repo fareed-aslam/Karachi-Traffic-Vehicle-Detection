@@ -1,0 +1,143 @@
+{
+  "n_images": 139,
+  "n_gt": 659,
+  "n_classes": 6,
+  "class_names": [
+    "rickshaw",
+    "bus",
+    "motorcycle"
+  ],
+  "conf": 0.25,
+  "iou": 0.5,
+  "iou_thresholds": [
+    0.5,
+    0.55,
+    0.6,
+    0.65,
+    0.7,
+    0.75,
+    0.8,
+    0.85,
+    0.9,
+    0.95
+  ],
+  "map50": 0.745302,
+  "map50_95": 0.5150416666666665,
+  "precision": 0.5799299883313885,
+  "recall": 0.7541729893778453,
+  "f1": 0.6556728232189974,
+  "tp": 497,
+  "fp": 360,
+  "fn": 162,
+  "per_class": {
+    "rickshaw": {
+      "ap50": 0.744296,
+      "ap75": 0.56934,
+      "ap50_95": 0.5449456,
+      "precision": 0.5618556701030928,
+      "recall": 0.7676056338028169,
+      "f1": 0.6488095238095238,
+      "n_gt": 142,
+      "n_pred": 194,
+      "tp": 109,
+      "fp": 85,
+      "fn": 33
+    },
+    "bus": {
+      "ap50": 0.769927,
+      "ap75": 0.656941,
+      "ap50_95": 0.5880550999999998,
+      "precision": 0.5806451612903226,
+      "recall": 0.8089887640449438,
+      "f1": 0.676056338028169,
+      "n_gt": 89,
+      "n_pred": 124,
+      "tp": 72,
+      "fp": 52,
+      "fn": 17
+    },
+    "motorcycle": {
+      "ap50": 0.721683,
+      "ap75": 0.411334,
+      "ap50_95": 0.4121243,
+      "precision": 0.5862708719851577,
+      "recall": 0.7383177570093458,
+      "f1": 0.6535677352637022,
+      "n_gt": 428,
+      "n_pred": 539,
+      "tp": 316,
+      "fp": 223,
+      "fn": 112
+    }
+  },
+  "coverage": {
+    "covered": 500,
+    "n_gt": 659,
+    "recall": 0.7587253414264037,
+    "per_class": {
+      "rickshaw": {
+        "covered": 109,
+        "n_gt": 142,
+        "recall": 0.7676056338028169
+      },
+      "bus": {
+        "covered": 75,
+        "n_gt": 89,
+        "recall": 0.8426966292134831
+      },
+      "motorcycle": {
+        "covered": 316,
+        "n_gt": 428,
+        "recall": 0.7383177570093458
+      }
+    }
+  },
+  "tag": "ens_e4e3e2",
+  "weights": [
+    "xl_yolo11l_768",
+    "xl_yolo26m_768",
+    "xl_yolo11s_1024"
+  ],
+  "ensemble": "wbf",
+  "wbf_iou": 0.55,
+  "score_mode": "max",
+  "tta": true,
+  "confusion_matrix": [
+    [
+      109,
+      0,
+      0,
+      33
+    ],
+    [
+      3,
+      72,
+      0,
+      14
+    ],
+    [
+      0,
+      0,
+      316,
+      112
+    ],
+    [
+      82,
+      52,
+      223,
+      0
+    ]
+  ],
+  "confusion_labels": [
+    "rickshaw",
+    "bus",
+    "motorcycle",
+    "background"
+  ],
+  "confusion_row_labels": [
+    "rickshaw",
+    "bus",
+    "motorcycle",
+    "background"
+  ]
+}
